@@ -1,0 +1,4 @@
+# Giữ LF cho script shell + Dockerfile để build trong container Linux không gãy,
+# kể cả khi clone trên Windows (autocrlf).
+*.sh        text eol=lf
+Dockerfile  text eol=lf
